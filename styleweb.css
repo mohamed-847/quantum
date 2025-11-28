@@ -1,0 +1,369 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    background-color: rgb(243, 247, 247);
+    border: 1px solid rgb(231, 228, 228);
+}
+
+.navbar ul li {
+    display: inline-block;
+    padding-right: 20px;
+    font-size: larger;
+}
+.navbar ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+.navbar ul li a:hover {
+    color: rgb(60, 61, 61);
+}
+
+#logo {
+    padding-right: 760px;
+    padding-left: 15px;
+    font-weight: bold;
+}
+
+.homebody {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.hometext {
+    background-image: url(pic/auth-background.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 30px;
+    width: 1140px;
+    height: 450px;
+    border-radius: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hometext button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/*top picks*/
+.top-picks{
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.top-picks h2 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.items{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.item{
+    background-color: #e4e0e0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 5px rgb(0, 0, 0.1);
+    width: 150px;
+    text-align: center;
+}
+.item img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.item p{
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+}
+/* Recommended Products */
+.recommended {
+    padding: 40px 20px 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.recommended-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.recommended-header h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 28px;
+    padding: 12px 12px 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+    display: flex;
+  flex-direction: column;
+    gap: 18px;
+}
+
+.product-image {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    height: 360px;
+}
+
+.product-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+.product-image .secondary {
+    opacity: 0;
+}
+
+.product-card:hover .primary {
+    opacity: 0;
+}
+
+.product-card:hover .secondary {
+    opacity: 1;
+}
+
+.product-info h3 {
+    margin: 10px 0 6px;
+    font-size: 20px;
+}
+
+.price {
+font-size: 18px;
+    color: #555;
+    margin: 0;
+}
+
+.color-dots {
+    display: flex;
+    gap: 8px;
+}
+
+.color-dots .dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--dot-color, #d9d9d9);
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+}
+/* About Furniro */
+.about-furniro {
+    max-width: 1200px;
+    margin: 0 55px 100px;
+    padding: 0 20px;
+}
+
+.about-image,
+.about-text {
+    width: 48%;
+    float: left;
+}
+
+.about-image img {
+    width: 100%;
+    max-height: 400px; /* Adjust this value to make the image shorter */
+    object-fit: cover; /* Ensures the image maintains its aspect ratio */
+    border-radius: 30px;
+    display: block;
+}
+
+.about-text {
+    padding-left: 40px;
+}
+
+.about-text .tagline {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    color: #888;
+}
+.about-text h2 {
+    font-size: 36px;
+    margin: 10px 0 20px;
+}
+
+.about-text p {
+    line-height: 1.6;
+    color: #444;
+}
+
+.about-highlights {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 20px 10px;
+}
+
+.about-highlights li {
+    font-weight: 600;
+    color: #333;
+}
+
+.about-highlights .icon {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #fff3ec;
+    color: #d15a1d;
+    text-align: center;
+    line-height: 28px;
+ margin-right: 10px;
+    font-size: 14px;
+}
+
+.clearfix {
+    clear: both;
+}
+
+/* Footer styles */
+/* Footer styles */
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.contact-info, .footer-links {
+    width: 45%;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-links .customer-service,
+.footer-links .terms-policies {
+    width: 45%;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin: 5px 0;
+}
+
+.footer-links a {
+    color: #bbb;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.activate-windows {
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+/* Icons */
+.icon-phone::before {
+    content: "\260E";
+    margin-right: 10px;
+}
+
+.icon-globe::before {
+    content: "\1F310";
+    margin-right: 10px;
+}
+
+/* Social Media Icon Styling */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    opacity: 0.7;
+}
+
+footer .footer-bottom p {
+    margin: 5px 0;
+}
+
+footer .footer-content p {
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.8;
+}
